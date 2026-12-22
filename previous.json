@@ -1,21 +1,23 @@
 {
-    "version":  "1.1.11",
-    "notes":  [
-                  "Hide merged duplicate profiles from Profile Dashboard lists, including when Include Archived is selected."
-              ],
-    "windows":  {
-                    "url":  "https://raw.githubusercontent.com/JoshuaCaudill1118/vita-nova-updates/main/windows/VitaNovaDatabase-1.1.11.jar",
-                    "jarUrl":  "https://raw.githubusercontent.com/JoshuaCaudill1118/vita-nova-updates/main/windows/VitaNovaDatabase-1.1.11.jar",
-                    "jarSha256":  "9D67137B6472821BE6F6273E267FF36E4D4AFA790B3EFB4516DA6120D0B1F8E7",
-                    "installerUrl":  "https://157-230-8-171.sslip.io/downloads/windows/VitaLinkStaffSetup.exe"
-                },
-    "macos":  {
-                  "url":  "https://github.com/JoshuaCaudill1118/vita-nova-updates/tree/main/downloads/macos",
-                  "jarUrl":  "https://raw.githubusercontent.com/JoshuaCaudill1118/vita-nova-updates/main/windows/VitaNovaDatabase-1.1.11.jar",
-                  "jarSha256":  "9D67137B6472821BE6F6273E267FF36E4D4AFA790B3EFB4516DA6120D0B1F8E7"
-              },
-    "baseline":  {
-                     "rollbackTag":  "safe-1.0.169",
-                     "notes":  "safe-1.0.169 remains the rollback/reference baseline."
-                 }
+  "version": "1.1.45",
+  "notes": [
+    "Add Remove Youth to event attendance on laptop, phone and tablet, with a short youth-and-event confirmation.",
+    "Remove only the selected event signup and attendance, keep the youth profile and other records, update roster totals immediately, and retain an audit record.",
+    "Keep event roster rows readable in dark mode and arrange controls for laptop and touch screens."
+  ],
+  "windows": {
+    "url": "https://raw.githubusercontent.com/JoshuaCaudill1118/vita-nova-updates/main/windows/VitaNovaDatabase-1.1.45.jar",
+    "jarUrl": "https://raw.githubusercontent.com/JoshuaCaudill1118/vita-nova-updates/main/windows/VitaNovaDatabase-1.1.45.jar",
+    "jarSha256": "ECE8DAB7162A51D32E7CA5662C1D15D72DA8FF67F3667380365EBF6F69C3C5E6",
+    "installerUrl": "https://157-230-8-171.sslip.io/downloads/windows/VitaLinkStaffSetup.exe"
+  },
+  "macos": {
+    "url": "https://github.com/JoshuaCaudill1118/vita-nova-updates/tree/main/downloads/macos",
+    "jarUrl": "https://raw.githubusercontent.com/JoshuaCaudill1118/vita-nova-updates/main/windows/VitaNovaDatabase-1.1.45.jar",
+    "jarSha256": "ECE8DAB7162A51D32E7CA5662C1D15D72DA8FF67F3667380365EBF6F69C3C5E6"
+  },
+  "baseline": {
+    "rollbackTag": "safe-1.0.169",
+    "notes": "safe-1.0.169 remains the rollback/reference baseline."
+  }
 }

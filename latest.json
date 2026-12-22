@@ -1,21 +1,19 @@
 {
-  "version": "1.1.46",
+  "version": "1.1.47",
   "notes": [
-    "Make team-member and outreach fields staff-only on youth intake links; blank staff fields do not block youth submission.",
-    "Create and attach the intake PDF automatically in the youth-submission transaction. A PDF failure rolls submission back safely.",
-    "Show Awaiting Youth, Awaiting Staff, Awaiting Youth and Staff, or Completed, with separate status filters.",
-    "Retain the complete RHY goals table on the preceding page and reserve the final intake page for the logo and signatures."
+    "Remove the separate Regenerate PDF button from desktop and web Intake dashboards.",
+    "Keep Update/Save and Open PDF actions; saved packet updates refresh the PDF automatically."
   ],
   "windows": {
-    "url": "https://raw.githubusercontent.com/JoshuaCaudill1118/vita-nova-updates/main/windows/VitaNovaDatabase-1.1.46.jar",
-    "jarUrl": "https://raw.githubusercontent.com/JoshuaCaudill1118/vita-nova-updates/main/windows/VitaNovaDatabase-1.1.46.jar",
-    "jarSha256": "9E08D43259B78CE0227E230CB1B5ABCE3960BA9B102229413CE7B12D3B3A70A3",
+    "url": "https://raw.githubusercontent.com/JoshuaCaudill1118/vita-nova-updates/main/windows/VitaNovaDatabase-1.1.47.jar",
+    "jarUrl": "https://raw.githubusercontent.com/JoshuaCaudill1118/vita-nova-updates/main/windows/VitaNovaDatabase-1.1.47.jar",
+    "jarSha256": "7042FA1EDBCA75BCC5B4A49D90A26C46AB26BE6311B2C4994D65B85972AAA612",
     "installerUrl": "https://157-230-8-171.sslip.io/downloads/windows/VitaLinkStaffSetup.exe"
   },
   "macos": {
     "url": "https://github.com/JoshuaCaudill1118/vita-nova-updates/tree/main/downloads/macos",
-    "jarUrl": "https://raw.githubusercontent.com/JoshuaCaudill1118/vita-nova-updates/main/windows/VitaNovaDatabase-1.1.46.jar",
-    "jarSha256": "9E08D43259B78CE0227E230CB1B5ABCE3960BA9B102229413CE7B12D3B3A70A3"
+    "jarUrl": "https://raw.githubusercontent.com/JoshuaCaudill1118/vita-nova-updates/main/windows/VitaNovaDatabase-1.1.47.jar",
+    "jarSha256": "7042FA1EDBCA75BCC5B4A49D90A26C46AB26BE6311B2C4994D65B85972AAA612"
   },
   "baseline": {
     "rollbackTag": "safe-1.0.169",

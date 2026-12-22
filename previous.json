@@ -1,20 +1,21 @@
 {
-  "version": "1.1.45",
+  "version": "1.1.46",
   "notes": [
-    "Add Remove Youth to event attendance on laptop, phone and tablet, with a short youth-and-event confirmation.",
-    "Remove only the selected event signup and attendance, keep the youth profile and other records, update roster totals immediately, and retain an audit record.",
-    "Keep event roster rows readable in dark mode and arrange controls for laptop and touch screens."
+    "Make team-member and outreach fields staff-only on youth intake links; blank staff fields do not block youth submission.",
+    "Create and attach the intake PDF automatically in the youth-submission transaction. A PDF failure rolls submission back safely.",
+    "Show Awaiting Youth, Awaiting Staff, Awaiting Youth and Staff, or Completed, with separate status filters.",
+    "Retain the complete RHY goals table on the preceding page and reserve the final intake page for the logo and signatures."
   ],
   "windows": {
-    "url": "https://raw.githubusercontent.com/JoshuaCaudill1118/vita-nova-updates/main/windows/VitaNovaDatabase-1.1.45.jar",
-    "jarUrl": "https://raw.githubusercontent.com/JoshuaCaudill1118/vita-nova-updates/main/windows/VitaNovaDatabase-1.1.45.jar",
-    "jarSha256": "ECE8DAB7162A51D32E7CA5662C1D15D72DA8FF67F3667380365EBF6F69C3C5E6",
+    "url": "https://raw.githubusercontent.com/JoshuaCaudill1118/vita-nova-updates/main/windows/VitaNovaDatabase-1.1.46.jar",
+    "jarUrl": "https://raw.githubusercontent.com/JoshuaCaudill1118/vita-nova-updates/main/windows/VitaNovaDatabase-1.1.46.jar",
+    "jarSha256": "9E08D43259B78CE0227E230CB1B5ABCE3960BA9B102229413CE7B12D3B3A70A3",
     "installerUrl": "https://157-230-8-171.sslip.io/downloads/windows/VitaLinkStaffSetup.exe"
   },
   "macos": {
     "url": "https://github.com/JoshuaCaudill1118/vita-nova-updates/tree/main/downloads/macos",
-    "jarUrl": "https://raw.githubusercontent.com/JoshuaCaudill1118/vita-nova-updates/main/windows/VitaNovaDatabase-1.1.45.jar",
-    "jarSha256": "ECE8DAB7162A51D32E7CA5662C1D15D72DA8FF67F3667380365EBF6F69C3C5E6"
+    "jarUrl": "https://raw.githubusercontent.com/JoshuaCaudill1118/vita-nova-updates/main/windows/VitaNovaDatabase-1.1.46.jar",
+    "jarSha256": "9E08D43259B78CE0227E230CB1B5ABCE3960BA9B102229413CE7B12D3B3A70A3"
   },
   "baseline": {
     "rollbackTag": "safe-1.0.169",

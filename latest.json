@@ -1,20 +1,20 @@
 {
-  "version": "1.1.48",
+  "version": "1.1.49",
   "notes": [
-    "Align intake answers and signatures with their printed PDF lines and table cells.",
-    "Refresh the saved intake PDF after youth submission, including when staff signed first.",
-    "Keep team member and outreach signatures/dates separate, and leave unsigned fields blank."
+    "Correct SOFI headings, field widths and signature alignment.",
+    "Keep complete Immediate Needs responses inside readable, paginated tables.",
+    "Improve wide report PDF exports and refresh both blank packet templates."
   ],
   "windows": {
-    "url": "https://raw.githubusercontent.com/JoshuaCaudill1118/vita-nova-updates/main/windows/VitaNovaDatabase-1.1.48.jar",
-    "jarUrl": "https://raw.githubusercontent.com/JoshuaCaudill1118/vita-nova-updates/main/windows/VitaNovaDatabase-1.1.48.jar",
-    "jarSha256": "EDDCAA222E09B99DB5C8BC852183DDBF09CEC5F3F32E83ABEAB3951A7EF81D45",
+    "url": "https://raw.githubusercontent.com/JoshuaCaudill1118/vita-nova-updates/main/windows/VitaNovaDatabase-1.1.49.jar",
+    "jarUrl": "https://raw.githubusercontent.com/JoshuaCaudill1118/vita-nova-updates/main/windows/VitaNovaDatabase-1.1.49.jar",
+    "jarSha256": "58FF2D1A9CE8DA76715CFE074EF73DC62F3C8F1B7FA04F753008AFD2E00F739F",
     "installerUrl": "https://157-230-8-171.sslip.io/downloads/windows/VitaLinkStaffSetup.exe"
   },
   "macos": {
     "url": "https://github.com/JoshuaCaudill1118/vita-nova-updates/tree/main/downloads/macos",
-    "jarUrl": "https://raw.githubusercontent.com/JoshuaCaudill1118/vita-nova-updates/main/windows/VitaNovaDatabase-1.1.48.jar",
-    "jarSha256": "EDDCAA222E09B99DB5C8BC852183DDBF09CEC5F3F32E83ABEAB3951A7EF81D45"
+    "jarUrl": "https://raw.githubusercontent.com/JoshuaCaudill1118/vita-nova-updates/main/windows/VitaNovaDatabase-1.1.49.jar",
+    "jarSha256": "58FF2D1A9CE8DA76715CFE074EF73DC62F3C8F1B7FA04F753008AFD2E00F739F"
   },
   "baseline": {
     "rollbackTag": "safe-1.0.169",

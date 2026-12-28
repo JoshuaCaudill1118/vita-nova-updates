@@ -1,19 +1,20 @@
 {
-  "version": "1.1.47",
+  "version": "1.1.48",
   "notes": [
-    "Remove the separate Regenerate PDF button from desktop and web Intake dashboards.",
-    "Keep Update/Save and Open PDF actions; saved packet updates refresh the PDF automatically."
+    "Align intake answers and signatures with their printed PDF lines and table cells.",
+    "Refresh the saved intake PDF after youth submission, including when staff signed first.",
+    "Keep team member and outreach signatures/dates separate, and leave unsigned fields blank."
   ],
   "windows": {
-    "url": "https://raw.githubusercontent.com/JoshuaCaudill1118/vita-nova-updates/main/windows/VitaNovaDatabase-1.1.47.jar",
-    "jarUrl": "https://raw.githubusercontent.com/JoshuaCaudill1118/vita-nova-updates/main/windows/VitaNovaDatabase-1.1.47.jar",
-    "jarSha256": "7042FA1EDBCA75BCC5B4A49D90A26C46AB26BE6311B2C4994D65B85972AAA612",
+    "url": "https://raw.githubusercontent.com/JoshuaCaudill1118/vita-nova-updates/main/windows/VitaNovaDatabase-1.1.48.jar",
+    "jarUrl": "https://raw.githubusercontent.com/JoshuaCaudill1118/vita-nova-updates/main/windows/VitaNovaDatabase-1.1.48.jar",
+    "jarSha256": "EDDCAA222E09B99DB5C8BC852183DDBF09CEC5F3F32E83ABEAB3951A7EF81D45",
     "installerUrl": "https://157-230-8-171.sslip.io/downloads/windows/VitaLinkStaffSetup.exe"
   },
   "macos": {
     "url": "https://github.com/JoshuaCaudill1118/vita-nova-updates/tree/main/downloads/macos",
-    "jarUrl": "https://raw.githubusercontent.com/JoshuaCaudill1118/vita-nova-updates/main/windows/VitaNovaDatabase-1.1.47.jar",
-    "jarSha256": "7042FA1EDBCA75BCC5B4A49D90A26C46AB26BE6311B2C4994D65B85972AAA612"
+    "jarUrl": "https://raw.githubusercontent.com/JoshuaCaudill1118/vita-nova-updates/main/windows/VitaNovaDatabase-1.1.48.jar",
+    "jarSha256": "EDDCAA222E09B99DB5C8BC852183DDBF09CEC5F3F32E83ABEAB3951A7EF81D45"
   },
   "baseline": {
     "rollbackTag": "safe-1.0.169",
